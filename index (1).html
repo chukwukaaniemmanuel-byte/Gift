@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presents</title>
+  <style>
+  
+  *{
+    margin: 0;
+  }
+  body{
+    color: white;
+    background-color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  h1{
+    margin-top: 50px;
+    font-size: 60px;
+  }
+  h2{
+    margin-top: 35%;
+    font-size: 40px;
+  }
+  .container{
+    position: relative;
+    margin-top: 10%;
+    margin-bottom: 20px;
+  }
+  img{
+    width: 350px;
+  }
+  .gift{
+    transition: 0.8s ease-out;
+  }
+  .gift-size{
+    width: 400px;
+    transition: 0.5s ease-in;
+  }
+  .card, .card2, .card3{
+    position: absolute;
+    width: 150px;
+    transition: 0.7s ease-in;
+  }
+  .wish{
+    transition: 0.7s ease-in;
+  }
+  .gift-cards-pack{
+    bottom: 30%;
+    left: 27%;
+  }
+  .gift-cards-pack-2{
+    top: -10%;
+    left: 5%;
+  }
+  .gift-cards-pack-3{
+    top: 10%;
+    right: 5%;
+  }
+  .footer{
+    margin-top: 150px;
+  }
+    
+  </style>
+</head>
+
+<body>
+  
+  <h1 class="h1">Click on the box</h1>
+  
+  <h2 class="words"></h2>
+  
+  <div class="container">
+    <img class="wish" src="">
+    
+    <img class="card gift-cards-pack" src="">
+    
+    <img class="card2 gift-cards-pack-2" src="">
+    
+    <img class="card3 gift-cards-pack-3" src="">
+    
+    <img class="gift" src="Package/488237_transparent.png" onclick="change()">
+  </div>
+  
+  <h4 class="text"></h4>
+  
+  <div class="footer"></div>
+  
+  <script>
+  
+    let name = prompt('What is your name please?')
+    
+    let pack = document.querySelector('.gift');
+    function change() {
+      pack.src='Package/file_00000000b09091f4b76cc49be654ab1a.png';
+      pack.classList.add('gift-size');
+      document.querySelector('.wish').src='Package/Merry Christmas .png'
+      document.querySelector('.card').src="Package/background_clean_final_2.png";
+      document.querySelector('.card2').src="Package/background_clean_final_2.png";
+      document.querySelector('.card3').src="Package/background_clean_final_2.png";
+      
+      document.querySelector('.words').innerHTML = `I love you ${name} so much`;
+      document.querySelector('.h1').innerHTML = null;
+      document.querySelector('.footer').innerHTML = 'Sent with love by Darlington ';
+      document.querySelector('.text').innerHTML = 'Have a nice day celebration and Happy New Year in Advance';
+    }
+  
+  </script>
+  
+</body>
+
+</html>
